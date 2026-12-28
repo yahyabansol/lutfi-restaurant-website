@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Lutfi Restaurant & BBQ, Link Road Sarban, Abbottabad — charcoal BBQ. Straight off the coals. Concept preview by Bansol with sample menu and sample prices.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="data:,">
+<title>Lutfi Restaurant &amp; BBQ — Straight Off the Coals | Concept by Bansol</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --coal:#14100C;      /* ground */
+  --smoke:#241B14;     /* raised surface on coal */
+  --paper:#F4EDE3;     /* light ground / ink on coal */
+  --ash:#8A7B6B;       /* muted */
+  --ember:#E4571E;     /* the one accent */
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{background:var(--coal);color:var(--paper);font-family:"Archivo",system-ui,sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+button{font:inherit;cursor:pointer;color:inherit;background:none;border:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ember);outline-offset:3px}
+::selection{background:var(--ember);color:var(--paper)}
+.display{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:-.01em}
+.label{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+@media(min-width:900px){.wrap{padding:0 40px}}
+
+/* concept strip */
+.concept{background:var(--ember);color:var(--paper);text-align:center;padding:8px 16px;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+
+/* nav */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--coal) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid color-mix(in srgb,var(--ash) 35%,transparent)}
+.nav{display:flex;align-items:center;gap:18px;padding-top:14px;padding-bottom:14px}
+.wordmark{font-family:"Anton",Impact,sans-serif;font-size:26px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;line-height:1}
+.wordmark i{font-style:normal;color:var(--ember)}
+.nav nav{display:none;gap:26px;margin-left:26px}
+.nav nav a{text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ash);transition:color .3s var(--ease)}
+.nav nav a:hover{color:var(--paper)}
+@media(min-width:820px){.nav nav{display:flex}}
+.nav .spacer{flex:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:11px 20px;border-radius:999px;font-weight:800;font-size:14px;text-decoration:none;transition:transform .35s var(--ease),background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn-ember{background:var(--ember);color:var(--paper)}
+.btn-ember:hover{transform:translateY(-2px)}
+.btn-line{border:1px solid color-mix(in srgb,var(--paper) 45%,transparent);color:var(--paper)}
+.btn-line:hover{border-color:var(--paper);transform:translateY(-2px)}
+.btn-dark{background:var(--coal);color:var(--paper)}
+.btn-dark:hover{transform:translateY(-2px)}
+.btn[disabled]{opacity:.35;pointer-events:none}
+.basket-pill{position:relative}
+.basket-pill .count{position:absolute;top:-7px;right:-4px;min-width:22px;height:22px;padding:0 5px;border-radius:999px;background:var(--paper);color:var(--coal);font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.basket-pill .count[hidden]{display:none}
+.basket-pill .count.pop{animation:pop .5s var(--ease)}
+@keyframes pop{40%{transform:scale(1.5)}}
+
+/* section scaffolding */
+section{padding:84px 0}
+@media(min-width:900px){section{padding:120px 0}}
+.sec-head{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-bottom:14px}
+.sec-head .verb{font-size:clamp(44px,8vw,92px)}
+.sec-head .verb em{font-style:normal;color:var(--ember)}
+.sec-sub{max-width:520px;color:var(--ash);font-size:17px}
+.light{background:var(--paper);color:var(--coal)}
+.light .sec-sub{color:color-mix(in srgb,var(--ash) 85%,var(--coal))}
+
+/* ---------- HERO ---------- */
+.hero{padding:34px 0 0;position:relative;overflow:hidden}
+.hero-meta{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--ash)}
+.hero-meta b{color:var(--paper)}
+.hero h1{font-size:clamp(96px,24.5vw,340px);text-align:center;margin-top:6px;position:relative;z-index:2;letter-spacing:.005em}
+.hero h1 i{font-style:normal;color:var(--ember)}
+.hero-band{position:relative;z-index:1;margin-top:clamp(-52px,-4.5vw,-18px);height:clamp(240px,42vw,520px);overflow:hidden}
+.hero-band img{width:100%;height:118%;object-fit:cover;object-position:center 58%;will-change:transform}
+.hero-band::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--coal) 55%,transparent),transparent 34%,transparent 62%,var(--coal) 100%)}
+#embers{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+.hero-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:30px 20px 64px;position:relative;z-index:4}
+@media(min-width:900px){.hero-foot{padding-left:40px;padding-right:40px}}
+.hero-tag{font-size:clamp(34px,5.6vw,64px);max-width:9em}
+.hero-tag em{font-style:normal;color:var(--ember)}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero-ctas .btn{padding:15px 26px;font-size:15px}
+.rise{animation:rise .9s var(--ease) both}
+.rise.d1{animation-delay:.1s}.rise.d2{animation-delay:.22s}.rise.d3{animation-delay:.36s}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+
+/* marquee */
+.marquee{border-top:1px solid color-mix(in srgb,var(--ash) 35%,transparent);border-bottom:1px solid color-mix(in srgb,var(--ash) 35%,transparent);overflow:hidden;padding:14px 0}
+.marquee-track{display:flex;width:max-content;animation:slide 30s linear infinite}
+.marquee-track span{font-family:"Anton",Impact,sans-serif;text-transform:uppercase;font-size:20px;letter-spacing:.08em;white-space:nowrap;padding-right:.6em;color:var(--ash)}
+.marquee-track b{color:var(--ember);font-weight:400}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- FAN ---------- */
+.fan-grid{display:grid;gap:36px;margin-top:44px}
+@media(min-width:960px){.fan-grid{grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}}
+.grill{position:relative;background:var(--smoke);border:1px solid color-mix(in srgb,var(--ash) 30%,transparent);border-radius:24px;padding:28px 22px 22px;overflow:hidden}
+.grill-dish{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:16/10;background:var(--coal)}
+.grill-dish img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .7s var(--ease),transform .9s var(--ease)}
+.grill-dish img.on{opacity:1;transform:scale(1)}
+.grill-dish .dish-tag{position:absolute;left:14px;bottom:14px;z-index:2;background:var(--coal);color:var(--paper);padding:7px 13px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.grill-dish .dish-tag b{color:var(--ember)}
+.coals{display:flex;justify-content:center;gap:6px;margin-top:20px;flex-wrap:nowrap}
+.coal{flex:1;max-width:64px;aspect-ratio:1.25;border-radius:46% 54% 52% 48%/58% 44% 56% 42%;background:radial-gradient(circle at 50% 62%,color-mix(in srgb,var(--ember) calc(var(--heat,20)*1%),#2A2019) 0%,#1D150F 68%);box-shadow:0 0 calc(var(--heat,20)*.45px) color-mix(in srgb,var(--ember) calc(var(--heat,20)*.9%),transparent);transition:background .4s var(--ease),box-shadow .4s var(--ease)}
+.coal:nth-child(2n){transform:translateY(5px) rotate(6deg)}
+.coal:nth-child(3n){transform:translateY(-3px) rotate(-5deg)}
+.flames{display:flex;justify-content:center;gap:10px;height:44px;align-items:flex-end;margin-top:-6px;pointer-events:none}
+.flame{width:14px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:linear-gradient(180deg,color-mix(in srgb,var(--ember) 35%,var(--paper)),var(--ember));transform-origin:50% 100%;transform:scaleY(calc(var(--heat,20)/100));opacity:calc(var(--heat,20)/130);transition:transform .45s var(--ease),opacity .45s var(--ease);animation:flick 1.1s ease-in-out infinite alternate}
+.flame:nth-child(2n){animation-duration:.8s;height:38px}
+.flame:nth-child(3n){animation-duration:1.35s;height:30px}
+.flame{height:44px}
+@keyframes flick{from{rotate:-4deg}to{rotate:4deg}}
+.heat-read{display:flex;align-items:baseline;gap:14px}
+.heat-temp{font-size:clamp(72px,11vw,128px);color:var(--ember);line-height:.9}
+.heat-stage{font-size:clamp(26px,4vw,40px)}
+.heat-note{color:var(--ash);margin-top:8px;max-width:24em}
+.heat-meter{height:8px;border-radius:99px;background:var(--smoke);margin:26px 0 8px;overflow:hidden}
+.heat-meter i{display:block;height:100%;width:20%;background:var(--ember);border-radius:99px;transition:width .45s var(--ease)}
+.fan-controls{display:flex;gap:12px;align-items:center;margin-top:22px;flex-wrap:wrap}
+input[type=range]{-webkit-appearance:none;appearance:none;flex:1;min-width:170px;height:46px;background:transparent;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:99px;background:linear-gradient(90deg,var(--smoke),var(--ember))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-13px;border-radius:50%;background:var(--paper);border:6px solid var(--ember);transition:transform .3s var(--ease)}
+input[type=range]::-webkit-slider-thumb:hover{transform:scale(1.14)}
+input[type=range]::-moz-range-track{height:8px;border-radius:99px;background:linear-gradient(90deg,var(--smoke),var(--ember))}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--paper);border:6px solid var(--ember)}
+
+/* ---------- SKEWER ---------- */
+.skewer-stage{margin-top:44px;background:var(--coal);color:var(--paper);border-radius:24px;padding:38px 20px 30px;position:relative;overflow:hidden}
+@media(min-width:900px){.skewer-stage{padding:52px 44px 38px}}
+.rod-wrap{position:relative;padding:26px 6px}
+.rod{position:absolute;left:0;right:0;top:50%;height:5px;transform:translateY(-50%);background:linear-gradient(90deg,var(--ash),var(--paper) 85%);border-radius:99px}
+.rod::after{content:"";position:absolute;right:-2px;top:50%;transform:translateY(-50%);border-left:22px solid var(--paper);border-top:7px solid transparent;border-bottom:7px solid transparent}
+.rod::before{content:"";position:absolute;left:-4px;top:50%;width:34px;height:34px;transform:translateY(-50%);border:5px solid var(--ash);border-radius:50%}
+.pieces{position:relative;display:flex;align-items:center;justify-content:center;gap:4px;min-height:104px;padding:0 30px 0 44px}
+@media(min-width:900px){.pieces{min-height:132px;gap:7px}}
+.slot{flex:1;max-width:92px;aspect-ratio:.82;border:2px dashed color-mix(in srgb,var(--ash) 55%,transparent);border-radius:20px;display:flex;align-items:center;justify-content:center;color:var(--ash);font-size:20px}
+.piece{flex:1;max-width:92px;aspect-ratio:.82;border-radius:22px;position:relative;box-shadow:inset 0 -14px 22px rgba(0,0,0,.35),inset 0 10px 16px rgba(255,255,255,.22),0 14px 26px rgba(0,0,0,.45);animation:drop .55s var(--ease) both;transition:transform .35s var(--ease)}
+.piece:hover{transform:translateY(-6px) rotate(-2deg)}
+.piece span{position:absolute;inset:auto 0 8px;text-align:center;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.92);text-shadow:0 1px 6px rgba(0,0,0,.6)}
+@keyframes drop{from{opacity:0;transform:translateY(-56px) rotate(-7deg)}to{opacity:1;transform:none}}
+.p-malai{background:linear-gradient(150deg,#E8C98F,#C99B57)}
+.p-tikka{background:linear-gradient(150deg,#C2431B,#7E2410)}
+.p-seekh{background:linear-gradient(150deg,#8A4B2A,#5A2C15);border-radius:34px}
+.p-lamb{background:linear-gradient(150deg,#9E3B2E,#632016)}
+.p-onion{background:linear-gradient(150deg,#EFE3D2,#CBB79E)}
+.p-capsicum{background:linear-gradient(150deg,#4E7A3A,#2E4F22)}
+.p-tomato{background:linear-gradient(150deg,#D6492E,#9C2817);border-radius:50%}
+.skewer-read{display:flex;gap:28px;flex-wrap:wrap;align-items:baseline;border-top:1px solid color-mix(in srgb,var(--ash) 35%,transparent);padding-top:20px;margin-top:8px}
+.skewer-read .num{font-size:clamp(38px,6vw,58px)}
+.skewer-read .num em{font-style:normal;color:var(--ember)}
+.skewer-read .lab{color:var(--ash)}
+.skewer-read .spacer{flex:1}
+.tray{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.tray button{display:flex;align-items:center;gap:10px;min-height:52px;padding:9px 16px 9px 10px;border:1.5px solid color-mix(in srgb,var(--ash) 55%,transparent);border-radius:999px;font-weight:700;font-size:14px;color:var(--coal);transition:transform .35s var(--ease),border-color .35s var(--ease),background .35s var(--ease)}
+.tray button:hover{transform:translateY(-3px);border-color:var(--coal)}
+.tray button:active{transform:scale(.96)}
+.tray .swatch{width:30px;height:30px;border-radius:10px;box-shadow:inset 0 -7px 12px rgba(0,0,0,.3),inset 0 5px 8px rgba(255,255,255,.25)}
+.tray small{color:var(--ash);font-weight:600}
+.skewer-hint{color:var(--ash);margin-top:16px;font-size:14px}
+
+/* ---------- MENU ---------- */
+.menu-cols{display:grid;gap:8px 72px;margin-top:40px}
+@media(min-width:960px){.menu-cols{grid-template-columns:1fr 1fr}}
+.menu-cat{margin-top:34px}
+.menu-cat h3{font-size:15px;letter-spacing:.16em;color:var(--ember);margin-bottom:8px}
+.dish{display:flex;align-items:baseline;gap:10px;padding:13px 0;border-bottom:1px solid color-mix(in srgb,var(--ash) 32%,transparent)}
+.dish .name{font-weight:700;font-size:17px}
+.dish .name small{display:block;font-weight:500;color:var(--ash);font-size:13.5px;margin-top:1px}
+.dish .leader{flex:1;border-bottom:2px dotted color-mix(in srgb,var(--ash) 65%,transparent);transform:translateY(-4px);min-width:24px}
+.dish .price{font-family:"Anton",Impact,sans-serif;font-size:19px;white-space:nowrap}
+.dish .price small{font-family:"Archivo",sans-serif;font-size:10px;font-weight:800;letter-spacing:.1em;color:var(--ash);display:block;text-align:right}
+.add{flex-shrink:0;width:42px;height:42px;border-radius:50%;border:1.5px solid var(--coal);font-size:20px;line-height:1;display:flex;align-items:center;justify-content:center;transition:background .3s var(--ease),color .3s var(--ease),transform .3s var(--ease)}
+.add:hover{background:var(--ember);border-color:var(--ember);color:var(--paper);transform:rotate(90deg)}
+.add.in{background:var(--coal);color:var(--paper)}
+.sample-flag{display:inline-block;margin-top:18px;border:1.5px dashed var(--ember);color:var(--ember);border-radius:999px;padding:7px 15px;font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+
+/* ---------- TEAR ---------- */
+.tear-grid{display:grid;gap:40px;margin-top:44px;align-items:center}
+@media(min-width:960px){.tear-grid{grid-template-columns:.9fr 1.1fr;gap:72px}}
+.poster-stack{position:relative;max-width:480px;margin:0 auto;width:100%;aspect-ratio:4/4.7}
+.poster{position:absolute;inset:0;background:var(--paper);color:var(--coal);border-radius:6px;padding:34px 30px;display:flex;flex-direction:column;box-shadow:0 30px 60px rgba(0,0,0,.5);touch-action:pan-y;user-select:none;-webkit-user-select:none;transition:transform .65s var(--ease),opacity .65s var(--ease)}
+.poster::before{content:"";position:absolute;top:0;left:0;right:0;height:14px;background:radial-gradient(circle at 10px -4px,transparent 9px,var(--paper) 10px);background-size:26px 14px;filter:drop-shadow(0 1px 0 color-mix(in srgb,var(--ash) 50%,transparent))}
+.poster .p-top{display:flex;justify-content:space-between;color:var(--ash);margin-top:8px}
+.poster h3{font-size:clamp(46px,9vw,72px);margin-top:22px}
+.poster h3 em{font-style:normal;color:var(--ember)}
+.poster p{color:color-mix(in srgb,var(--ash) 85%,var(--coal));margin-top:14px;max-width:22em}
+.poster .p-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:14px;border-top:2px dashed color-mix(in srgb,var(--ash) 55%,transparent);padding-top:16px}
+.poster .p-foot .big{font-size:30px}
+.poster.torn{transform:translate(115%,14%) rotate(17deg);opacity:0;pointer-events:none}
+.poster.behind{transform:rotate(-2.4deg) translateY(10px) scale(.975)}
+.poster.behind2{transform:rotate(2deg) translateY(20px) scale(.95)}
+.tear-copy .count{color:var(--ash);margin-top:18px}
+.tear-copy .btn{margin-top:24px}
+
+/* ---------- PACK ---------- */
+#pack,#tear{overflow:clip}
+.pack-grid{display:grid;gap:40px;margin-top:44px;align-items:start}
+@media(min-width:960px){.pack-grid{grid-template-columns:1fr 1fr;gap:72px}}
+.slip{background:#FFFDF7;color:var(--coal);border-radius:4px;padding:30px 28px 26px;box-shadow:0 34px 70px rgba(0,0,0,.5);position:relative;transform:rotate(-1.1deg);transition:transform .65s var(--ease)}
+.slip.packed{transform:rotate(0) scale(.985)}
+.slip::after{content:"";position:absolute;left:0;right:0;bottom:-11px;height:12px;background:linear-gradient(-45deg,transparent 8px,#FFFDF7 0) 0 0/16px 16px repeat-x,linear-gradient(45deg,transparent 8px,#FFFDF7 0) 8px 0/16px 16px repeat-x}
+.slip-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--coal);padding-bottom:14px}
+.slip-head .display{font-size:30px}
+.slip-head .display i{font-style:normal;color:var(--ember)}
+.slip-head span{color:var(--ash);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-align:right}
+.slip-items{padding:8px 0}
+.slip-empty{color:var(--ash);padding:26px 0;text-align:center;font-weight:600}
+.s-row{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px dashed color-mix(in srgb,var(--ash) 55%,transparent);animation:rise .5s var(--ease) both}
+.s-row .nm{flex:1;font-weight:700}
+.s-row .nm small{display:block;color:var(--ash);font-weight:500;font-size:12.5px}
+.stepper{display:flex;align-items:center;gap:2px;border:1.5px solid color-mix(in srgb,var(--ash) 60%,transparent);border-radius:999px;padding:2px}
+.stepper button{width:34px;height:34px;border-radius:50%;font-size:17px;font-weight:800;display:flex;align-items:center;justify-content:center;transition:background .3s var(--ease)}
+.stepper button:hover{background:var(--paper)}
+.stepper b{min-width:24px;text-align:center}
+.s-row .lt{font-family:"Anton",Impact,sans-serif;font-size:17px;min-width:74px;text-align:right}
+.slip-total{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--coal);padding-top:16px;margin-top:6px}
+.slip-total .display{font-size:34px}
+.slip-total small{display:block;color:var(--ash);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:10.5px}
+.stamp{position:absolute;top:44%;left:50%;transform:translate(-50%,-50%) rotate(-11deg) scale(1.55);border:4px solid var(--ember);color:var(--ember);border-radius:10px;padding:8px 22px;font-family:"Anton",Impact,sans-serif;font-size:38px;letter-spacing:.14em;text-transform:uppercase;opacity:0;pointer-events:none;transition:opacity .35s var(--ease),transform .45s var(--ease)}
+.slip.packed .stamp{opacity:.92;transform:translate(-50%,-50%) rotate(-11deg) scale(1)}
+.pack-actions{display:flex;flex-direction:column;gap:12px;margin-top:26px}
+.pack-actions .btn{padding:16px 24px;font-size:15.5px;width:100%}
+.pack-note{color:var(--ash);font-size:14px;margin-top:14px}
+
+/* ---------- FIND / FOOTER ---------- */
+.find{padding-bottom:0}
+.find-grid{display:grid;gap:36px;margin-top:40px}
+@media(min-width:900px){.find-grid{grid-template-columns:1fr 1fr 1fr}}
+.find-cell{border-top:2px solid var(--coal);padding-top:18px}
+.find-cell .label{color:var(--ember);margin-bottom:10px;display:block}
+.find-cell .big{font-size:clamp(24px,3.4vw,34px);line-height:1.12}
+.find-cell a.big{text-decoration:none}
+.find-cell a.big:hover{color:var(--ember)}
+.find-cell p{color:color-mix(in srgb,var(--ash) 85%,var(--coal));margin-top:8px}
+footer{background:var(--coal);color:var(--paper);padding:70px 0 40px;overflow:hidden}
+.foot-giant{font-size:clamp(84px,19vw,280px);text-align:center;color:transparent;-webkit-text-stroke:2px color-mix(in srgb,var(--ash) 65%,transparent);line-height:.95}
+.foot-giant i{font-style:normal;-webkit-text-stroke:2px var(--ember)}
+.foot-row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:44px;padding-top:24px;border-top:1px solid color-mix(in srgb,var(--ash) 35%,transparent);color:var(--ash);font-size:13.5px}
+.foot-row b{color:var(--paper)}
+
+/* toast + sticky */
+.toast{position:fixed;left:50%;bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,18px);background:var(--paper);color:var(--coal);font-weight:800;font-size:14px;padding:13px 22px;border-radius:999px;z-index:80;opacity:0;pointer-events:none;transition:opacity .4s var(--ease),transform .4s var(--ease);box-shadow:0 18px 40px rgba(0,0,0,.45);max-width:calc(100vw - 36px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.sticky-bar{position:fixed;left:14px;right:14px;bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;display:flex;gap:10px}
+.sticky-bar a,.sticky-bar button{flex:1;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+@media(min-width:820px){.sticky-bar{display:none}}
+body{padding-bottom:84px}
+@media(min-width:820px){body{padding-bottom:0}}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .marquee-track{transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept preview by Bansol — sample menu, sample prices</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="wordmark" href="#top">Lutfi<i>.</i></a>
+    <nav aria-label="Sections">
+      <a href="#fan">Fan</a><a href="#skewer">Skewer</a><a href="#menu">Menu</a><a href="#tear">Tear</a><a href="#pack">Pack</a>
+    </nav>
+    <div class="spacer"></div>
+    <a class="btn btn-line" href="tel:+923147550698">Call</a>
+    <a class="btn btn-ember basket-pill" href="#pack">Basket<span class="count" id="basketCount" hidden>0</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<div class="hero">
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="hero-meta rise">
+      <span class="label">Restaurant &amp; BBQ — <b>Charcoal only</b></span>
+      <span class="label">Link Road, Sarban, <b>Abbottabad</b></span>
+    </div>
+    <h1 class="display rise d1">Lutfi<i>.</i></h1>
+  </div>
+  <div class="hero-band rise d2">
+    <img id="heroImg" src="assets/hero-grill.jpg" alt="Seekh kebabs grilling over open charcoal flames" fetchpriority="high">
+  </div>
+  <div class="wrap hero-foot">
+    <p class="display hero-tag rise d3">Straight off <em>the coals.</em></p>
+    <div class="hero-ctas rise d3">
+      <a class="btn btn-ember" href="#fan">Fan the coals</a>
+      <a class="btn btn-line" href="tel:+923147550698">+92 314 7550698</a>
+    </div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+<!-- FAN -->
+<section id="fan" aria-labelledby="fan-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="display verb" id="fan-h">Fan <em>it.</em></h2></div>
+    <p class="sec-sub">Drag the heat. The coals answer, and the dish changes with the fire.</p>
+    <div class="fan-grid">
+      <div class="grill" id="grill">
+        <div class="flames" aria-hidden="true"><i class="flame"></i><i class="flame"></i><i class="flame"></i><i class="flame"></i><i class="flame"></i><i class="flame"></i><i class="flame"></i></div>
+        <div class="grill-dish">
+          <img data-stage="0" src="assets/malai-boti.jpg" alt="Chicken malai boti on a skewer">
+          <img data-stage="1" src="assets/chicken-tikka.jpg" alt="Charred chicken tikka pieces">
+          <img data-stage="2" src="assets/seekh-kebab.jpg" alt="Beef seekh kebabs on the grill">
+          <img data-stage="3" src="assets/lamb-chops.jpg" alt="Lamb chops searing over coals">
+          <span class="dish-tag" id="dishTag">On the grill — <b>Malai Boti</b></span>
+        </div>
+        <div class="coals" aria-hidden="true"><i class="coal"></i><i class="coal"></i><i class="coal"></i><i class="coal"></i><i class="coal"></i><i class="coal"></i><i class="coal"></i></div>
+      </div>
+      <div>
+        <div class="heat-read">
+          <span class="display heat-temp"><span id="heatTemp">272</span>°</span>
+          <span class="display heat-stage" id="heatStage">Warming</span>
+        </div>
+        <p class="heat-note" id="heatNote">Coals catching. Gentle heat for malai boti — cream marinades burn if you rush them.</p>
+        <div class="heat-meter" aria-hidden="true"><i id="heatMeter"></i></div>
+        <div class="fan-controls">
+          <input type="range" id="heatSlider" min="0" max="100" value="20" aria-label="Coal heat">
+          <button class="btn btn-ember" id="fanBtn" type="button">Stoke it</button>
+        </div>
+        <p class="label" style="color:var(--ash);margin-top:14px">Drag, or tap Stoke — heat fades on its own</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKEWER -->
+<section class="light" id="skewer" aria-labelledby="skewer-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="display verb" id="skewer-h">Skewer <em>it.</em></h2></div>
+    <p class="sec-sub">Tap pieces onto the rod. Eight fit. Tap a piece to pull it off.</p>
+
+    <div class="skewer-stage">
+      <div class="rod-wrap">
+        <div class="rod" aria-hidden="true"></div>
+        <div class="pieces" id="pieces"></div>
+      </div>
+      <div class="skewer-read">
+        <div><div class="display num"><span id="skWeight">0</span><em>g</em></div><div class="label lab">On the rod</div></div>
+        <div><div class="display num">Rs <span id="skPrice">0</span></div><div class="label lab">Sample price</div></div>
+        <div><div class="display num"><span id="skCount">0</span><em>/8</em></div><div class="label lab">Pieces</div></div>
+        <div class="spacer"></div>
+        <button class="btn btn-line" id="skClear" type="button">Clear</button>
+        <button class="btn btn-ember" id="skAdd" type="button" disabled>Add skewer to basket</button>
+      </div>
+    </div>
+
+    <div class="tray" id="tray" role="group" aria-label="Skewer pieces"></div>
+    <p class="skewer-hint">Weights and prices are samples for this concept — the restaurant confirms the real ones.</p>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="light" id="menu" aria-labelledby="menu-h" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="display verb" id="menu-h">Read <em>it.</em></h2></div>
+    <p class="sec-sub">The menu, set in type. Tap + to pack a dish into your basket.</p>
+    <span class="sample-flag">Sample menu — sample prices</span>
+    <div class="menu-cols" id="menuCols"></div>
+  </div>
+</section>
+
+<!-- TEAR -->
+<section id="tear" aria-labelledby="tear-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="display verb" id="tear-h">Tear <em>it.</em></h2></div>
+    <p class="sec-sub">Offer posters on the wall. Drag one off — the next is already pinned behind it.</p>
+    <div class="tear-grid">
+      <div class="poster-stack" id="posterStack"></div>
+      <div class="tear-copy">
+        <p class="display" style="font-size:clamp(30px,4.5vw,46px)" id="tearTitle">Three posters.<br>One wall.</p>
+        <p class="count" id="tearCount">Poster 1 of 3 — sample offers for this concept.</p>
+        <button class="btn btn-ember" id="tearBtn" type="button">Tear this one off</button>
+        <button class="btn btn-line" id="restackBtn" type="button" hidden>Pin them back up</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PACK -->
+<section id="pack" aria-labelledby="pack-h" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="display verb" id="pack-h">Pack <em>it.</em></h2></div>
+    <p class="sec-sub">Your basket, written up as a slip. Pack it, then send it on WhatsApp.</p>
+    <div class="pack-grid">
+      <div class="slip" id="slip">
+        <div class="slip-head">
+          <span class="display">Lutfi<i>.</i></span>
+          <span>Order slip<br>Link Road, Sarban</span>
+        </div>
+        <div class="slip-items" id="slipItems"></div>
+        <div class="slip-total">
+          <span><small>Sample total</small><span class="label" style="color:var(--ash)">Confirm on WhatsApp</span></span>
+          <span class="display" id="slipTotal">Rs 0</span>
+        </div>
+        <div class="stamp" aria-hidden="true">Packed</div>
+      </div>
+      <div>
+        <p class="display" style="font-size:clamp(30px,4.5vw,46px)">Nothing is sent<br>until you tap.</p>
+        <p style="color:var(--ash);margin-top:14px;max-width:26em">Packing stamps the slip and writes your WhatsApp message. You review it there before sending — or just call the number.</p>
+        <div class="pack-actions">
+          <button class="btn btn-ember" id="packBtn" type="button" disabled>Pack the order</button>
+          <a class="btn btn-line" id="waBtn" href="#" target="_blank" rel="noopener" hidden>Send slip on WhatsApp</a>
+          <a class="btn btn-line" href="tel:+923147550698">Call +92 314 7550698</a>
+        </div>
+        <p class="pack-note">Sample prices throughout this concept. The restaurant confirms real prices, timing and delivery on your message or call.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIND -->
+<section class="light find" id="find" aria-labelledby="find-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="display verb" id="find-h">Find <em>it.</em></h2></div>
+    <p class="sec-sub">Follow the smoke down Link Road.</p>
+    <div class="find-grid">
+      <div class="find-cell">
+        <span class="label">Address</span>
+        <p class="display big">Link Road, Sarban<br>Abbottabad</p>
+        <p>Khyber Pakhtunkhwa, Pakistan</p>
+      </div>
+      <div class="find-cell">
+        <span class="label">Phone &amp; WhatsApp</span>
+        <a class="display big" href="tel:+923147550698">+92 314<br>7550698</a>
+        <p>Call it in, or send the packed slip.</p>
+      </div>
+      <div class="find-cell">
+        <span class="label">Directions</span>
+        <a class="display big" href="https://www.google.com/maps/dir/?api=1&amp;destination=Lutfi%20Restaurant%20%26%20BBQ%2C%20Link%20Road%2C%20Sarban%2C%20Abbottabad" target="_blank" rel="noopener">Open in<br>Google Maps</a>
+        <p>Straight to the coals.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="display foot-giant" aria-hidden="true">Lutfi<i>.</i></div>
+    <div class="foot-row">
+      <span><b>Concept preview by Bansol.</b> Not the restaurant's official website.</span>
+      <span>Sample menu &amp; sample prices — confirm with the restaurant.</span>
+      <span>Lutfi Restaurant &amp; BBQ · Link Road, Sarban, Abbottabad · +92 314 7550698</span>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-bar">
+  <a class="btn btn-line" href="tel:+923147550698" style="background:var(--coal)">Call</a>
+  <a class="btn btn-ember" href="#pack">Basket — <span id="stickyTotal">Rs 0</span></a>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+var WA = "923147550698";
+var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function rs(n){ return "Rs " + n.toLocaleString("en-PK"); }
+function el(id){ return document.getElementById(id); }
+
+/* marquee */
+(function(){
+  var words = "Charcoal only <b>·</b> Straight off the coals <b>·</b> Link Road, Sarban <b>·</b> Abbottabad <b>·</b> ";
+  var chunk = "<span>" + words.repeat(3) + "</span>";
+  el("marquee").innerHTML = chunk + chunk;
+})();
+
+/* toast */
+var toastTimer;
+function toast(msg){
+  var t = el("toast"); t.textContent = msg; t.classList.add("show");
+  clearTimeout(toastTimer); toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 2400);
+}
+
+/* ---------- basket ---------- */
+var basket = {}; /* id -> {name, price, qty, note} */
+function basketCount(){ var n=0; for(var k in basket) n+=basket[k].qty; return n; }
+function basketTotal(){ var n=0; for(var k in basket) n+=basket[k].qty*basket[k].price; return n; }
+function addToBasket(id, name, price, note){
+  if(basket[id]) basket[id].qty++;
+  else basket[id] = {name:name, price:price, qty:1, note:note||""};
+  renderBasket(true);
+  toast(name + " packed into the basket");
+}
+function renderBasket(pop){
+  var count = basketCount(), total = basketTotal();
+  var badge = el("basketCount");
+  badge.hidden = count === 0; badge.textContent = count;
+  if(pop && count){ badge.classList.remove("pop"); void badge.offsetWidth; badge.classList.add("pop"); }
+  el("stickyTotal").textContent = rs(total);
+  el("slipTotal").textContent = rs(total);
+  el("packBtn").disabled = count === 0;
+  /* any change un-stamps the slip */
+  el("slip").classList.remove("packed");
+  el("waBtn").hidden = true;
+  el("packBtn").textContent = count === 0 ? "Pack the order" : "Pack the order — " + rs(total);
+  var box = el("slipItems"); box.innerHTML = "";
+  if(count === 0){
+    box.innerHTML = '<p class="slip-empty">The slip is blank.<br>Skewer something, or tap + on the menu.</p>';
+    return;
+  }
+  Object.keys(basket).forEach(function(id){
+    var it = basket[id];
+    var row = document.createElement("div"); row.className = "s-row";
+    row.innerHTML =
+      '<div class="nm">' + it.name + (it.note ? "<small>" + it.note + "</small>" : "<small>Sample price " + rs(it.price) + "</small>") + "</div>" +
+      '<div class="stepper"><button type="button" data-act="dec" aria-label="One less ' + it.name + '">−</button><b>' + it.qty + '</b><button type="button" data-act="inc" aria-label="One more ' + it.name + '">+</button></div>' +
+      '<div class="lt">' + rs(it.price * it.qty) + "</div>";
+    row.querySelector('[data-act="dec"]').addEventListener("click", function(){
+      it.qty--; if(it.qty <= 0) delete basket[id]; renderBasket(false); syncMenuButtons();
+    });
+    row.querySelector('[data-act="inc"]').addEventListener("click", function(){
+      it.qty++; renderBasket(false); syncMenuButtons();
+    });
+    box.appendChild(row);
+  });
+}
+
+/* ---------- FAN ---------- */
+var STAGES = [
+  {max:24,  stage:"Warming", dish:"Malai Boti",   note:"Coals catching. Gentle heat for malai boti — cream marinades burn if you rush them."},
+  {max:54,  stage:"Smoking", dish:"Chicken Tikka", note:"Steady smoke now. Tikka wants this — char at the edges, juice in the middle."},
+  {max:79,  stage:"Searing", dish:"Seekh Kebab",  note:"Proper sear. Seekh kebabs firm up fast here — turn them or lose them."},
+  {max:100, stage:"Blazing", dish:"Lamb Chops",   note:"Full blaze. Lamb chops only — fat crisping, flames licking the bone."}
+];
+var heat = 20, heatStageIdx = -1;
+function setHeat(v){
+  heat = Math.max(0, Math.min(100, Math.round(v)));
+  el("heatSlider").value = heat;
+  el("grill").style.setProperty("--heat", heat);
+  el("heatTemp").textContent = Math.round(160 + heat * 5.6);
+  el("heatMeter").style.width = heat + "%";
+  var idx = STAGES.findIndex(function(s){ return heat <= s.max; });
+  if(idx !== heatStageIdx){
+    heatStageIdx = idx;
+    var s = STAGES[idx];
+    el("heatStage").textContent = s.stage;
+    el("heatNote").textContent = s.note;
+    el("dishTag").innerHTML = "On the grill — <b>" + s.dish + "</b>";
+    document.querySelectorAll(".grill-dish img").forEach(function(img){
+      img.classList.toggle("on", +img.dataset.stage === idx);
+    });
+  }
+  emberRate = heat / 100;
+}
+el("heatSlider").addEventListener("input", function(e){ setHeat(+e.target.value); });
+el("fanBtn").addEventListener("click", function(){ setHeat(heat + 18); });
+setInterval(function(){ if(heat > 12 && document.activeElement !== el("heatSlider")) setHeat(heat - 1); }, 900);
+setHeat(20);
+
+/* ember particles over hero */
+var emberRate = .2;
+(function(){
+  var canvas = el("embers"), ctx = canvas.getContext("2d"), parts = [], W, H, running = true;
+  function size(){ W = canvas.width = canvas.offsetWidth; H = canvas.height = canvas.offsetHeight; }
+  size(); window.addEventListener("resize", size);
+  function spawn(){
+    parts.push({x:Math.random()*W, y:H+8, r:1+Math.random()*2.6, vy:.5+Math.random()*1.3, vx:(Math.random()-.5)*.5, life:1, decay:.0035+Math.random()*.005});
+  }
+  function frame(){
+    if(running && !reduced){
+      ctx.clearRect(0,0,W,H);
+      var target = 14 + emberRate * 70;
+      while(parts.length < target) spawn();
+      parts = parts.filter(function(p){ return p.life > 0 && p.y > -12; });
+      parts.forEach(function(p){
+        p.x += p.vx + Math.sin(p.y*.02)*.35; p.y -= p.vy; p.life -= p.decay;
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.283);
+        ctx.fillStyle = "rgba(228,87,30," + (p.life*.85) + ")"; ctx.fill();
+      });
+    }
+    requestAnimationFrame(frame);
+  }
+  frame();
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(function(e){ running = e[0].isIntersecting; }).observe(canvas);
+  }
+})();
+
+/* hero parallax */
+if(!reduced){
+  var heroImg = el("heroImg"), ticking = false;
+  window.addEventListener("scroll", function(){
+    if(ticking) return; ticking = true;
+    requestAnimationFrame(function(){
+      var y = window.scrollY;
+      if(y < window.innerHeight) heroImg.style.transform = "translateY(" + (y * .14) + "px)";
+      ticking = false;
+    });
+  }, {passive:true});
+}
+
+/* ---------- SKEWER ---------- */
+var PIECES = [
+  {id:"malai",    name:"Malai Boti", grams:45, price:110, cls:"p-malai",    short:"Malai"},
+  {id:"tikka",    name:"Tikka Cube", grams:50, price:95,  cls:"p-tikka",    short:"Tikka"},
+  {id:"seekh",    name:"Seekh",      grams:60, price:130, cls:"p-seekh",    short:"Seekh"},
+  {id:"lamb",     name:"Lamb",       grams:55, price:190, cls:"p-lamb",     short:"Lamb"},
+  {id:"onion",    name:"Onion",      grams:15, price:20,  cls:"p-onion",    short:"Onion"},
+  {id:"capsicum", name:"Capsicum",   grams:15, price:25,  cls:"p-capsicum", short:"Capsicum"},
+  {id:"tomato",   name:"Tomato",     grams:25, price:30,  cls:"p-tomato",   short:"Tomato"}
+];
+var skewer = [];
+function renderSkewer(){
+  var box = el("pieces"); box.innerHTML = "";
+  for(var i=0;i<8;i++){
+    if(skewer[i]){
+      (function(idx){
+        var p = skewer[idx];
+        var b = document.createElement("button");
+        b.type = "button"; b.className = "piece " + p.cls;
+        b.setAttribute("aria-label", "Remove " + p.name + " from skewer");
+        b.innerHTML = "<span>" + p.short + "</span>";
+        b.addEventListener("click", function(){ skewer.splice(idx,1); renderSkewer(); });
+        box.appendChild(b);
+      })(i);
+    } else {
+      var s = document.createElement("div"); s.className = "slot"; s.textContent = "+"; s.setAttribute("aria-hidden","true");
+      box.appendChild(s);
+    }
+  }
+  var grams = skewer.reduce(function(a,p){return a+p.grams;},0);
+  var price = skewer.reduce(function(a,p){return a+p.price;},0);
+  el("skWeight").textContent = grams;
+  el("skPrice").textContent = price.toLocaleString("en-PK");
+  el("skCount").textContent = skewer.length;
+  el("skAdd").disabled = skewer.length === 0;
+}
+PIECES.forEach(function(p){
+  var b = document.createElement("button");
+  b.type = "button";
+  b.innerHTML = '<span class="swatch ' + p.cls + '"></span>' + p.name + " <small>" + p.grams + "g · " + rs(p.price) + "</small>";
+  b.addEventListener("click", function(){
+    if(skewer.length >= 8){ toast("The rod is full — eight pieces max"); return; }
+    skewer.push(p); renderSkewer();
+  });
+  el("tray").appendChild(b);
+});
+el("skClear").addEventListener("click", function(){ skewer = []; renderSkewer(); });
+el("skAdd").addEventListener("click", function(){
+  if(!skewer.length) return;
+  var grams = skewer.reduce(function(a,p){return a+p.grams;},0);
+  var price = skewer.reduce(function(a,p){return a+p.price;},0);
+  var counts = {};
+  skewer.forEach(function(p){ counts[p.name] = (counts[p.name]||0)+1; });
+  var desc = Object.keys(counts).map(function(k){ return counts[k] + "× " + k; }).join(", ");
+  addToBasket("skewer-" + Date.now(), "My Skewer (" + grams + "g)", price, desc + " · sample price");
+  skewer = []; renderSkewer();
+});
+renderSkewer();
+
+/* ---------- MENU ---------- */
+var MENU = [
+  {cat:"Off the coals", items:[
+    {id:"chicken-tikka", name:"Chicken Tikka", note:"Charred edges, onion, lemon", price:420},
+    {id:"malai-boti", name:"Chicken Malai Boti", note:"8 pc · cream marinade, mint chutney", price:650},
+    {id:"chicken-boti", name:"Chicken Boti", note:"8 pc · classic red marinade", price:580},
+    {id:"mutton-boti", name:"Mutton Boti", note:"8 pc · ginger, garlic, crisped fat", price:950},
+    {id:"lamb-chops", name:"Lamb Chops", note:"4 pc · black pepper, open coals", price:1150},
+    {id:"bbq-wings", name:"BBQ Wings", note:"6 pc · glazed, sticky, chilli kick", price:450}
+  ]},
+  {cat:"Kebabs", items:[
+    {id:"beef-seekh", name:"Beef Seekh Kebab", note:"4 pc · green chilli, coriander", price:620},
+    {id:"chicken-seekh", name:"Chicken Seekh Kebab", note:"4 pc · lighter, still smoky", price:520},
+    {id:"reshami", name:"Reshami Kebab", note:"4 pc · cream, white pepper", price:680},
+    {id:"shami", name:"Shami Kebab", note:"2 pc · beef and chana daal", price:250}
+  ]},
+  {cat:"Platters", items:[
+    {id:"special-platter", name:"Lutfi Special Platter", note:"Tikka, boti, seekh, wings · serves 3–4", price:2850},
+    {id:"mixed-grill", name:"Mixed Grill for Two", note:"A bit of everything, two naan", price:1950},
+    {id:"family-platter", name:"Family Platter", note:"The full grill line-up · serves 5–6", price:3950}
+  ]},
+  {cat:"Karahi & mains", items:[
+    {id:"karahi-half", name:"Chicken Karahi — Half", note:"Fresh tomato, ginger, green chilli", price:1250},
+    {id:"karahi-full", name:"Chicken Karahi — Full", note:"For the whole table", price:2350},
+    {id:"mutton-karahi", name:"Mutton Karahi — Half", note:"Black pepper, desi ghee", price:2150},
+    {id:"handi", name:"Chicken Handi", note:"Boneless, creamy tomato", price:1350},
+    {id:"daal", name:"Daal Fry", note:"Garlic and red chilli tarka", price:450}
+  ]},
+  {cat:"Breads & rice", items:[
+    {id:"roghni", name:"Roghni Naan", note:"Sesame, brushed with butter", price:80},
+    {id:"garlic-naan", name:"Garlic Naan", note:"Garlic, fresh coriander", price:120},
+    {id:"roti", name:"Tandoori Roti", note:"Puffed fresh, every order", price:40},
+    {id:"pulao", name:"Chicken Pulao", note:"Yakhni rice, grilled chicken on top", price:420},
+    {id:"biryani", name:"Chicken Biryani", note:"Properly spiced, raita alongside", price:380}
+  ]},
+  {cat:"To finish", items:[
+    {id:"raita", name:"Mint Raita", note:"Cool against the char", price:120},
+    {id:"salad", name:"Fresh Salad", note:"Onion, cucumber, lemon", price:180},
+    {id:"chai", name:"Doodh Patti Chai", note:"Slow-brewed, full milk", price:150},
+    {id:"kheer", name:"Kheer", note:"Chilled, pistachio on top", price:250}
+  ]}
+];
+(function(){
+  var cols = el("menuCols");
+  MENU.forEach(function(group){
+    var sec = document.createElement("div"); sec.className = "menu-cat";
+    var h = document.createElement("h3"); h.className = "display"; h.textContent = group.cat; sec.appendChild(h);
+    group.items.forEach(function(it){
+      var row = document.createElement("div"); row.className = "dish";
+      row.innerHTML =
+        '<div class="name">' + it.name + "<small>" + it.note + "</small></div>" +
+        '<div class="leader" aria-hidden="true"></div>' +
+        '<div class="price">' + it.price.toLocaleString("en-PK") + "<small>Sample Rs</small></div>";
+      var add = document.createElement("button");
+      add.type = "button"; add.className = "add"; add.textContent = "+";
+      add.dataset.menuId = it.id;
+      add.setAttribute("aria-label", "Add " + it.name + " to basket");
+      add.addEventListener("click", function(){ addToBasket(it.id, it.name, it.price); syncMenuButtons(); });
+      row.appendChild(add);
+      sec.appendChild(row);
+    });
+    cols.appendChild(sec);
+  });
+})();
+function syncMenuButtons(){
+  document.querySelectorAll(".add[data-menu-id]").forEach(function(b){
+    var inBasket = !!basket[b.dataset.menuId];
+    b.classList.toggle("in", inBasket);
+    b.textContent = inBasket ? "✓" : "+";
+  });
+}
+
+/* ---------- TEAR ---------- */
+var POSTERS = [
+  {kicker:"Sample offer — concept", title:"Free naan<br><em>basket.</em>", body:"With any platter, a basket of roghni naan on the house. Sample offer for this concept — confirm before ordering.", foot:"With platters", footBig:"Rs 0"},
+  {kicker:"Sample offer — concept", title:"Chai after<br><em>the char.</em>", body:"Doodh patti to finish, half price with any karahi. Sample offer for this concept — confirm before ordering.", foot:"With karahi", footBig:"−50%"},
+  {kicker:"Sample offer — concept", title:"Feed the<br><em>whole table.</em>", body:"Family platter nights: extra seekh kebabs for the table. Sample offer for this concept — confirm before ordering.", foot:"Family platter", footBig:"+4 pc"}
+];
+var posterIdx = 0;
+function renderPosters(){
+  var stack = el("posterStack"); stack.innerHTML = "";
+  for(var i = posterIdx; i < POSTERS.length; i++){
+    (function(i){
+      var p = POSTERS[i];
+      var card = document.createElement("article");
+      card.className = "poster" + (i === posterIdx + 1 ? " behind" : i > posterIdx + 1 ? " behind2" : "");
+      card.style.zIndex = 10 - (i - posterIdx);
+      card.innerHTML =
+        '<div class="p-top"><span class="label">' + p.kicker + '</span><span class="label">Lutfi.</span></div>' +
+        '<h3 class="display">' + p.title + "</h3><p>" + p.body + "</p>" +
+        '<div class="p-foot"><span class="label" style="color:var(--ash)">' + p.foot + '</span><span class="display big">' + p.footBig + "</span></div>";
+      if(i === posterIdx) attachDrag(card);
+      stack.appendChild(card);
+    })(i);
+  }
+  var left = POSTERS.length - posterIdx;
+  el("tearCount").textContent = left > 0
+    ? "Poster " + (posterIdx + 1) + " of " + POSTERS.length + " — sample offers for this concept."
+    : "Wall's bare. Pin them back up and tear again.";
+  el("tearBtn").hidden = left === 0;
+  el("restackBtn").hidden = left !== 0;
+}
+function tearTop(){
+  var top = el("posterStack").firstElementChild;
+  if(!top) return;
+  top.classList.add("torn");
+  setTimeout(function(){ posterIdx++; renderPosters(); }, reduced ? 0 : 480);
+}
+function attachDrag(card){
+  var startX = null, dx = 0;
+  card.addEventListener("pointerdown", function(e){ startX = e.clientX; dx = 0; card.setPointerCapture(e.pointerId); card.style.transition = "none"; });
+  card.addEventListener("pointermove", function(e){
+    if(startX === null) return;
+    dx = e.clientX - startX;
+    card.style.transform = "translateX(" + dx + "px) rotate(" + (dx * .045) + "deg)";
+  });
+  function end(){
+    if(startX === null) return;
+    card.style.transition = ""; startX = null;
+    if(Math.abs(dx) > 90){ tearTop(); }
+    else { card.style.transform = ""; }
+  }
+  card.addEventListener("pointerup", end);
+  card.addEventListener("pointercancel", end);
+}
+el("tearBtn").addEventListener("click", tearTop);
+el("restackBtn").addEventListener("click", function(){ posterIdx = 0; renderPosters(); });
+renderPosters();
+
+/* ---------- PACK ---------- */
+el("packBtn").addEventListener("click", function(){
+  if(basketCount() === 0) return;
+  el("slip").classList.add("packed");
+  var lines = ["Assalam-o-Alaikum Lutfi Restaurant & BBQ, I'd like to order:", ""];
+  Object.keys(basket).forEach(function(id){
+    var it = basket[id];
+    lines.push(it.qty + " × " + it.name + (it.note ? " (" + it.note + ")" : "") + " — " + rs(it.price * it.qty));
+  });
+  lines.push("", "Sample total: " + rs(basketTotal()) + " (from the concept site — please confirm real prices).");
+  el("waBtn").href = "https://wa.me/" + WA + "?text=" + encodeURIComponent(lines.join("\n"));
+  el("waBtn").hidden = false;
+  el("packBtn").textContent = "Packed — ready to send";
+  toast("Slip packed. Nothing sent yet.");
+});
+
+renderBasket(false);
+</script>
+</body>
+</html>
